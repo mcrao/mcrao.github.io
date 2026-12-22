@@ -1,0 +1,15 @@
+{{- $alt := .Get "alt" | default (.Get "caption") | default "" -}}
+<figure class="my-6">
+  <img
+    src="{{ .Get "src" }}"
+    alt="{{ $alt }}"
+    class="{{ .Get "class" | default "mx-auto max-w-full rounded-xl border border-slate-300/70 shadow-md dark:border-slate-700/80" }}"
+    loading="lazy"
+    decoding="async"
+    {{ with .Get "width" }}width="{{ . }}"{{ end }}
+    {{ with .Get "height" }}height="{{ . }}"{{ end }}
+  >
+  {{ with .Get "caption" }}
+    <figcaption class="mt-2 text-center font-mono text-xs nerdy-muted-soft">{{ . | markdownify }}</figcaption>
+  {{ end }}
+</figure>

@@ -1,0 +1,63 @@
+profile:
+  name: "Manoj"
+  title: "Inference · Agents · Evals"
+  avatar: "images/gopher.png"
+  description: |-
+    AI engineer & researcher, KV-cache landlord.
+    I train tiny models & stress-test attention.
+    GPU bottlenecks → products & punchlines.
+  status:
+    label: "Status"
+    value: "AI Engineer @ 7-Eleven"
+    preference_label: "Focus"
+    preference: "GenAI · LLMs · Agents"
+  links:
+    - icon: website
+      label: About
+      url: /about/
+    - icon: article
+      label: Posts
+      url: /posts/
+    - icon: library
+      label: Journal
+      url: /journal/
+    - icon: file
+      label: Resume
+      url: /resume/
+    - icon: github
+      label: github.com/mcrao
+      url: https://github.com/mcrao
+    - icon: linkedin
+      label: linkedin.com/in/themanojchandrashekar
+      url: https://linkedin.com/in/themanojchandrashekar
+
+sections:
+  - id: profile-stats
+    type: stats
+    title: Profile Stats
+    items:
+      - label: Role
+        value: AI Engineer and Researcher
+        accent: emerald
+      - label: Focus
+        value: GenAI & Inference
+        accent: cyan
+      - label: Base
+        value: Dallas, TX
+        accent: amber
+      - label: Notes
+        value: Inference · Agents · Evals
+        accent: purple
+
+  - id: core-stack
+    type: tags
+    title: Core Stack
+    items:
+      - Python
+      - PyTorch
+      - LLMs
+      - RAG
+      - Agents
+      - Inference
+      - Docker
+      - Hugo

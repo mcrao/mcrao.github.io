@@ -1,0 +1,54 @@
+name: projects
+label: Projects
+description: View my portfolio projects
+quick: true
+weight: 40
+items:
+  - name: Legal SLM 125M
+    type: Project
+    tech:
+      - PyTorch
+      - LLMs
+      - Modal
+    description: 125M-parameter legal and financial LM pretrained from scratch on 2B tokens, with SFT, RAFT, and inference demos.
+    url: https://github.com/mcrao/legal-slm-125M
+  - name: InferTutor Arena Capstone
+    type: Capstone
+    tech:
+      - vLLM
+      - Modal
+      - H100
+    description: Multimodal Qwen3-VL-4B serving system on Modal H100s, tuned with vLLM for TTFT, ITL, and throughput.
+    url: https://github.com/mcrao/infert-tutor-arena-capstone
+  - name: Attention Mechanism Stress Tester
+    type: Benchmark
+    tech:
+      - PyTorch
+      - CUDA
+      - KV Cache
+    description: GPU systems benchmark comparing MHA, MQA, GQA, and MLA attention with roofline and KV-cache efficiency analysis.
+    url: https://github.com/mcrao/attention-mechanism-stress-tester
+  - name: Enhanced Groq Code CLI
+    type: Open Source
+    tech:
+      - CLI
+      - MCP
+      - Dev Tools
+    description: Enhanced Groq Code CLI with MCP integration and developer tools.
+    url: https://github.com/mcrao/groq-code-cli-enhanced
+  - name: Google's NotebookLM Clone
+    type: Project
+    tech:
+      - Python
+      - RAG
+      - LLMs
+    description: Upload PDFs, chat with them, and generate podcast-style AI audio conversations.
+    url: https://github.com/mcrao/Build-Notebook-LM-Clone
+  - name: Production RAG for Human Nutrition
+    type: Project
+    tech:
+      - Python
+      - RAG
+      - LLMs
+    description: Production-ready RAG chatbot built from scratch for human nutrition knowledge.
+    url: https://github.com/mcrao/RAG/tree/main/prod-rag

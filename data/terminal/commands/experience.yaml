@@ -1,0 +1,26 @@
+name: experience
+label: Experience
+description: Professional work history
+quick: true
+weight: 30
+roles:
+  - title: AI Engineer
+    company: 7-Eleven, Inc.
+    period: 2025 - Present
+    highlights:
+      - Building practical GenAI and LLM systems.
+  - title: Machine Learning Intern
+    company: 7-Eleven, Inc.
+    period: 2024 (Summer)
+  - title: Student University Partnership Intern
+    company: Commonwealth of Kentucky
+    period: 2024 (Spring)
+  - title: Lead Data Engineer
+    company: 7-Eleven, Inc.
+    period: 2022 - 2023
+  - title: Senior Data Engineer
+    company: Concentrix iLabs
+    period: 2021 - 2022
+  - title: Senior Data Engineer
+    company: Mindtree Limited
+    period: 2017 - 2021

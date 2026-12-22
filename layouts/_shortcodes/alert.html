@@ -1,0 +1,18 @@
+{{- $iconTypes := dict
+  "lightbulb" "tip"
+  "check" "tip"
+  "information-circle" "note"
+  "exclamation-triangle" "warning"
+  "triangle-exclamation" "warning"
+  "fire" "danger"
+-}}
+{{- $kind := .Get "type" -}}
+{{- with .Get "icon" }}{{ $kind = or $kind (index $iconTypes .) }}{{ end -}}
+{{- $kind = $kind | default "note" -}}
+{{- $accents := dict "note" "cyan" "tip" "emerald" "warning" "amber" "danger" "purple" -}}
+{{- $accent := index $accents $kind | default "cyan" -}}
+<div class="nerdy-card my-6 border-l-4 p-4" style="border-left-color: var(--accent-{{ $accent }});">
+  <div class="nerdy-prose prose prose-slate max-w-none text-sm dark:prose-invert">
+    {{ .Inner | markdownify }}
+  </div>
+</div>

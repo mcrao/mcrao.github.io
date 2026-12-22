@@ -1,0 +1,27 @@
+name: skills
+label: Skills
+description: My technical stack
+quick: true
+weight: 20
+categories:
+  - key: core_languages
+    items:
+      - Python
+      - SQL
+  - key: genai_llms
+    items:
+      - LLMs
+      - RAG
+      - Agents
+      - Inference Engineering
+      - KV Cache Systems
+  - key: data_platform
+    items:
+      - Data Pipelines
+      - Docker
+      - Production ML
+  - key: tools
+    items:
+      - Git
+      - Linux
+      - Hugo

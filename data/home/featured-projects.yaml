@@ -1,0 +1,82 @@
+id: featured-projects
+type: projects
+icon: code
+title: Featured Projects
+items:
+  - title: Legal SLM 125M
+    description: A 125M-parameter Llama-style legal and financial model pretrained from scratch on 2B tokens, with SFT, RAFT, and live inference demos.
+    tech:
+      - PyTorch
+      - LLMs
+      - Modal
+    accent: cyan
+    type: Project
+    links:
+      - label: Code
+        url: https://github.com/mcrao/legal-slm-125M
+        icon: github
+
+  - title: InferTutor Arena Capstone
+    description: A multimodal LLM serving capstone using vLLM on Modal H100s, tuned under load to beat reference TTFT, ITL, and throughput baselines.
+    tech:
+      - vLLM
+      - Modal
+      - H100
+    accent: purple
+    type: Capstone
+    links:
+      - label: Code
+        url: https://github.com/mcrao/infert-tutor-arena-capstone
+        icon: github
+
+  - title: Attention Mechanism Stress Tester
+    description: A PyTorch benchmark comparing MHA, MQA, GQA, and MLA attention on GPUs, with roofline plots, KV-cache efficiency scores, and deployment guidance.
+    tech:
+      - PyTorch
+      - CUDA
+      - KV Cache
+    accent: amber
+    type: Benchmark
+    links:
+      - label: Code
+        url: https://github.com/mcrao/attention-mechanism-stress-tester
+        icon: github
+
+  - title: Enhanced Groq Code CLI
+    description: An enhanced version of the Groq Code CLI with MCP integration, developer tools, and a refreshed color scheme.
+    tech:
+      - CLI
+      - MCP
+      - Dev Tools
+    accent: emerald
+    type: Open Source
+    links:
+      - label: Code
+        url: https://github.com/mcrao/groq-code-cli-enhanced
+        icon: github
+
+  - title: Google's NotebookLM Clone
+    description: A full-stack RAG app that lets users upload PDFs, chat with them, and generate podcast-style audio conversations with AI hosts.
+    tech:
+      - Python
+      - RAG
+      - LLMs
+    accent: cyan
+    type: Project
+    links:
+      - label: Code
+        url: https://github.com/mcrao/Build-Notebook-LM-Clone
+        icon: github
+
+  - title: Production RAG Application for Human Nutrition
+    description: A production-ready Retrieval-Augmented Generation chatbot built from scratch for human nutrition knowledge, with semantic search and LLM Q&A over a comprehensive nutrition PDF.
+    tech:
+      - Python
+      - RAG
+      - LLMs
+    accent: purple
+    type: Project
+    links:
+      - label: Code
+        url: https://github.com/mcrao/RAG/tree/main/prod-rag
+        icon: github

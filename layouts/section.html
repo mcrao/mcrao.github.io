@@ -1,0 +1,21 @@
+{{ define "main" }}
+  <div class="mx-auto max-w-5xl">
+    {{ partial "components/page-heading.html" (dict "title" .Title "description" .Description "eyebrow" (printf "~/%s" (.Section | default "section")) "accent" "emerald") }}
+
+    {{ with .Content }}
+      <article class="nerdy-card mb-8 p-5 sm:p-8">
+        <div class="nerdy-prose prose prose-slate max-w-none dark:prose-invert">
+          {{ . }}
+        </div>
+      </article>
+    {{ end }}
+
+    <div class="grid gap-4">
+      {{ range .Pages }}
+        {{ partial "components/page-card.html" . }}
+      {{ else }}
+        {{ partial "components/empty-state.html" (dict "message" "No pages found in this section yet.") }}
+      {{ end }}
+    </div>
+  </div>
+{{ end }}

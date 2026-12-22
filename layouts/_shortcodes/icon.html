@@ -1,0 +1,4 @@
+{{- $name := .Get 0 -}}
+{{- $icons := dict "link" "external" "email" "mail" -}}
+{{- $icon := index $icons $name | default $name -}}
+<span class="inline-flex h-4 w-4 align-[-0.15em]">{{ partial "components/icon.html" (dict "name" $icon "class" "h-4 w-4") }}</span>

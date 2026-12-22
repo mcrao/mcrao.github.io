@@ -1,0 +1,12 @@
+name: about
+label: About
+description: Information about me
+quick: true
+weight: 10
+greeting: "Oh, hey —"
+person_name: Manoj
+summary: "AI engineer & researcher, KV-cache landlord, and part-time GPU therapist."
+details:
+  - "I make LLMs faster and cheaper, then teach them to cite their sources so they can't lie with confidence."
+  - "Side quests: a 125M legal model from scratch, attention stress tests, RAG pipelines, and product ideas with dangerously good names."
+  - "Day job: building AI systems @ 7-Eleven. Night shift: convincing GPUs to confess where the latency went."

@@ -1,0 +1,15 @@
+{{ define "main" }}
+  <div class="mx-auto max-w-5xl">
+    {{ partial "components/page-heading.html" (dict "title" .Title "description" .Description "eyebrow" (printf "~/%s" (.Data.Plural | default "taxonomy")) "accent" "purple") }}
+
+    <div class="flex flex-wrap gap-2">
+      {{ range .Pages }}
+        <a class="nerdy-chip nerdy-chip-purple px-3 py-1.5 text-xs transition-colors hover:border-accent-purple/60" href="{{ .RelPermalink }}">
+          {{ .Title }} <span class="opacity-70">({{ len .Pages }})</span>
+        </a>
+      {{ else }}
+        {{ partial "components/empty-state.html" (dict "message" "No terms found yet.") }}
+      {{ end }}
+    </div>
+  </div>
+{{ end }}

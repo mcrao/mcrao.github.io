@@ -215,3 +215,15 @@ html {
 body {
     scrollbar-gutter: stable;
 }
+/* Nerdy post layouts: let content use the full width when no subject folders exist */
+@media screen and (min-width: 1024px) {
+    .nerdy-container.grid:not(:has(> .nerdy-sticky-sidebar)) > main,
+    .nerdy-container .grid:not(:has(> .nerdy-sticky-sidebar)) > main {
+        grid-column: span 12 / span 12;
+    }
+}
+
+/* Preserve the three-line profile introduction */
+.nerdy-sidebar-card > p {
+    white-space: pre-line;
+}

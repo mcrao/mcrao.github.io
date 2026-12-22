@@ -1,0 +1,7 @@
+id: recent-posts
+type: recent-posts
+icon: article
+title: Recent Writing
+limit: 5
+section: journal
+view_all_label: View all journal ->

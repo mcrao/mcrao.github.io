@@ -1,0 +1,62 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
+{{ with (.Description | default site.Params.description) }}<meta name="description" content="{{ . }}">{{ end }}
+{{ with site.Params.author }}<meta name="author" content="{{ . }}">{{ end }}
+
+{{ with .Params.externalUrl }}
+  {{ $canonical := . }}
+  {{ $redirect := . }}
+  {{ if not (or (hasPrefix . "http://") (hasPrefix . "https://") (hasPrefix . "//")) }}
+    {{ $canonical = . | absURL }}
+    {{ $redirect = . | relURL }}
+  {{ end }}
+  <link rel="canonical" href="{{ $canonical }}">
+  <meta http-equiv="refresh" content="0; url={{ $redirect }}">
+{{ end }}
+
+<link rel="icon" type="image/x-icon" href="{{ "favicon.ico" | relURL }}">
+<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
+
+{{ with resources.Get "js/theme-scheme.js" }}
+  {{ $opts := dict "minify" (not hugo.IsDevelopment) }}
+  {{ with . | js.Build $opts }}
+    {{ if hugo.IsDevelopment }}
+      <script src="{{ .RelPermalink }}"></script>
+    {{ else }}
+      {{ with . | fingerprint }}
+        <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous"></script>
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ partial "site/assets/css.html" . }}
+{{ partial "site/assets/js.html" . }}
+
+{{ if .HasShortcode "mermaid" }}
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (!window.mermaid) return;
+      window.mermaid.initialize({
+        startOnLoad: false,
+        theme: document.documentElement.classList.contains("dark") ? "dark" : "default"
+      });
+      window.mermaid.run();
+    });
+  </script>
+{{ end }}
+
+{{ with site.Config.Services.GoogleAnalytics.ID }}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ . }}');
+  </script>
+{{ end }}

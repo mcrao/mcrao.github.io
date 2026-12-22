@@ -1,0 +1,19 @@
+id: featured-publications
+type: publications
+icon: library
+title: Featured Publications
+items:
+  - title: LLM-Guided Hard Negative Mining for Structured Product Data Matching
+    venue: ICML 2026 Workshop
+    authors: "<strong>Manoj Chandrashekar Rao</strong>, Mohammed Abraar, Raj Abhijit Dandekar, Prathamesh Dinesh Joshi, Rajat Dandekar, Sreedath Panat"
+    description: "LLM-HN uses GPT-4o-mini to generate typed hard negatives for structured product matching, reaching comparable recall with 10% of labeled data at under $1.50 in API cost."
+    accent: cyan
+    link:
+      label: OpenReview
+      url: https://openreview.net/forum?id=oTxjy6BBcb
+
+  - title: How Many Latent-Attention Layers Does a Mamba-2 Hybrid Need to Retrieve?
+    venue: EMC2 @ AAAI
+    authors: "<strong>Manoj Chandrashekar Rao</strong>, Yash Dixit"
+    description: "Investigates how many latent-attention layers a Mamba-2 hybrid language model needs for effective retrieval."
+    accent: purple

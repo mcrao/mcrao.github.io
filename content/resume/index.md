@@ -68,6 +68,18 @@ layoutBackgroundHeaderSpace: false
     </thead>
     <tbody>
         <tr>
+            <td><img class="customEntitityLogo" src="icml.svg"/></td>
+            <td>LLM-Guided Hard Negative Mining for Structured Product Data Matching</td>
+            <td><strong>Manoj Chandrashekar Rao</strong>, Mohammed Abraar, Raj Abhijit Dandekar, Prathamesh Dinesh Joshi, Rajat Dandekar, Sreedath Panat. 2nd ICML Workshop on Foundation Models for Structured Data, 2026.</td>
+            <td><a href="https://openreview.net/forum?id=oTxjy6BBcb" target="_blank">OpenReview</a></td>
+        </tr>
+        <tr>
+            <td><img class="customEntitityLogo" src="paper.svg"/></td>
+            <td>How Many Latent-Attention Layers Does a Mamba-2 Hybrid Need to Retrieve?</td>
+            <td><strong>Manoj Chandrashekar Rao</strong>, Yash Dixit. Accepted at EMC2 at AAAI.</td>
+            <td>—</td>
+        </tr>
+        <tr>
             <td><img class="customEntitityLogo" src="arxiv.png"/></td>
             <td>Sensitivity-Positional Co-Localization in GQA Transformers</td>
             <td>Discovered that task-sensitive and RoPE-influential layers sit at opposite ends of Llama 3.1 8B, yet targeting both LoRA and RoPE adaptations at the sensitive layers beats all alternatives by 4–16pp across six benchmarks at just $100 compute - proving where you fine-tune matters more than why.</td>
@@ -90,23 +102,22 @@ layoutBackgroundHeaderSpace: false
     </thead>
     <tbody>
         <tr>
+            <td><img class="customEntitityLogo" src="legal-slm.svg"/></td>
+            <td>Legal/Financial SLM family - pretraining → alignment → eval, from scratch</td>
+            <td>Built a legal/financial SLM family end-to-end: pretrained a 125M Llama-style model from scratch on a self-cleaned 2.04B-token corpus (16K BPE, 8×H100, ppl 9.13), then layered SFT/RAFT/DPO/RLAIF (reward model + GRPO), a QLoRA Gemma-2-2B baseline, and KV-cache/speculative/ONNX-WebGPU inference - 22 models on HuggingFace, scored on a tokenizer-fair + independent LLM-judge leaderboard, served on Modal + Vercel.</td>
+            <td><a href="https://github.com/mcrao/legal-slm-125M" target="_blank">GitHub</a><br/><a href="https://legal-slm-125.vercel.app" target="_blank">Vercel</a></td>
+        </tr>
+        <tr>
+            <td><img class="customEntitityLogo" src="infertutor.svg"/></td>
+            <td>Optimized a Production-grade Multimodal LLM Inference Serving System</td>
+            <td>Developed and optimized a scalable multimodal LLM serving infrastructure using Qwen3-VL-4B, vLLM, Modal, and H100 GPUs, systematically tuning inference parameters (batching, prefix caching, chunked prefill, replicas, and concurrency) to maximize throughput while minimizing p95 latency and GPU cost under production-scale load tests.</td>
+            <td><a href="https://github.com/mcrao/infert-tutor-arena-capstone" target="_blank">GitHub</a></td>
+        </tr>
+        <tr>
             <td><img class="customEntitityLogo" src="rag.png"/></td>
-            <td>Production RAG Application for Human Nutrition</td>
-            <td>A production-ready Retrieval-Augmented Generation (RAG) chatbot built from scratch, specializing in human nutrition knowledge. This application processes a comprehensive nutrition PDF and enables intelligent Q&A through semantic search and large language model integration.</td>
+            <td>Production-Ready RAG Pipeline</td>
+            <td>Achieved production-grade document retrieval and generation, as validated by modular architecture and scalable design, by implementing a RAG system with LangChain, vector stores, and LLM orchestration.</td>
             <td><a href="https://github.com/mcrao/RAG/tree/main/prod-rag" target="_blank">GitHub</a></td>
-        </tr>
-        <tr>
-            <td><img class="customEntitityLogo" src="notebooklm.png"/></td>
-            <td>Google's NotebookLM Clone</td>
-            <td>A full-stack AI-powered application that replicates Google's NotebookLM functionality. Upload PDF documents, chat with them using advanced RAG (Retrieval-Augmented Generation), and automatically generate engaging podcast-style audio conversations with AI hosts discussing the document content.</td>
-            <td><a href="https://github.com/mcrao/Build-Notebook-LM-Clone" target="_blank">GitHub</a></td>
-        </tr>
-        <tr>
-            <td><img class="customEntitityLogo" src="groq.png"/></td>
-            <td>Enhanced Groq Code CLI</td>
-            <td>This is an enhanced version of the original Groq Code CLI with additional features including MCP integration, developer tools, and a refreshed purple-turquoise color scheme. All credit for the original codebase goes to the Groq team.
-            </td>
-            <td><a href="https://github.com/mcrao/groq-code-cli-enhanced" target="_blank">GitHub</a></td>
         </tr>
     </tbody>
 </table>
@@ -128,8 +139,8 @@ layoutBackgroundHeaderSpace: false
         <tr>
             <td><img class="customEntitityLogo" src="711.png"/></td>
             <td><a href="https://www.7-eleven.com/" target="_blank">7-Eleven, Inc</a></td>
-            <td>Machine Learning Engineer</td>
-            <td>2024-Present</td>
+            <td>AI Engineer</td>
+            <td>2025-Present</td>
             <td>Full Time</td>
         </tr>
         <tr>

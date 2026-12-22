@@ -1,0 +1,22 @@
+{
+  "name": "mcrao-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "hugo --renderToMemory && hugo --minify --gc --cleanDestinationDir",
+    "server": "hugo --renderToMemory && hugo server --buildDrafts --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/typography": "^0.5.20",
+    "alpinejs": "^3.15.12"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "tailwindcss": "^4.3.0"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "6.1.6"
+    }
+  }
+}

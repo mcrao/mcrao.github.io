@@ -1,0 +1,14 @@
+name: contact
+label: Contact
+description: How to reach me
+quick: true
+weight: 50
+intro: Let's talk about data, GenAI, or inference systems.
+links:
+  - label: GitHub
+    text: https://github.com/mcrao
+    url: https://github.com/mcrao
+  - label: LinkedIn
+    text: https://linkedin.com/in/themanojchandrashekar
+    url: https://linkedin.com/in/themanojchandrashekar
+outro: Use the quick commands above to explore more.

@@ -1,13 +1,9 @@
 # -- Site Configuration --
-# Refer to the theme docs for more details about each of these parameters.
-# https://blowfish.page/docs/getting-started/
+# Theme: Nerdy (https://github.com/hugo-themes/nerdy)
 
-theme = "blowfish" # UNCOMMENT THIS LINE
+theme = "nerdy"
 baseURL = "https://mcrao.github.io/"
 defaultContentLanguage = "en"
-disableLanguages = ['pt-pt']
-
-# pluralizeListTitles = "true" # hugo function useful for non-english languages, find out more in  https://gohugo.io/getting-started/configuration/#pluralizelisttitles
 
 enableRobotsTXT = true
 summaryLength = 30
@@ -17,24 +13,61 @@ buildFuture = false
 
 enableEmoji = true
 
-googleAnalytics = "G-63MWPTT5MM"
-
 timeout = "300s"
+
+[services.googleAnalytics]
+  ID = "G-63MWPTT5MM"
+
+[build.buildStats]
+  enable = true
+
+[[build.cachebusters]]
+  source = 'assets/notwatching/hugo_stats\.json'
+  target = 'css'
+
+[[build.cachebusters]]
+  source = '(postcss|tailwind)\.config\.(js|mjs|ts)'
+  target = 'css'
+
+[security.exec]
+  allow = [
+    '^(dart-)?sass(-embedded)?$',
+    '^go$',
+    '^git$',
+    '^node$',
+    '^postcss$',
+    '^tailwindcss$'
+  ]
+
+[module]
+  [[module.mounts]]
+    source = 'archetypes'
+    target = 'archetypes'
+  [[module.mounts]]
+    source = 'content'
+    target = 'content'
+  [[module.mounts]]
+    source = 'data'
+    target = 'data'
+  [[module.mounts]]
+    source = 'layouts'
+    target = 'layouts'
+  [[module.mounts]]
+    source = 'i18n'
+    target = 'i18n'
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    source = 'static'
+    target = 'static'
+  [[module.mounts]]
+    source = 'hugo_stats.json'
+    target = 'assets/notwatching/hugo_stats.json'
+    disableWatch = true
 
 [pagination]
   pagerSize = 27
-
-[params.author]
-  name = "Manoj"
-  image = "blowfish_pic.png"
-  headline = "ML Engineer"
-  subtitle = "🧠 GenAI · LLM · Agents"
-  bio = "ML Engineer @ 7-Eleven"
-  links = [
-  { bluesky = "https://bsky.app/profile/mchra0.bsky.social" },
-  { github = "https://github.com/mcrao" },
-  { linkedin = "https://linkedin.com/in/themanojchandrashekar" }
-  ]
 
 [imaging]
   anchor = 'Center'
@@ -50,35 +83,15 @@ timeout = "300s"
   filename = 'sitemap.xml'
   priority = 0.5
 
-[outputs]
-  home = ["HTML", "RSS", "JSON"]
+# Journal uses Nerdy's post layout without moving or editing any content files.
+[[cascade]]
+  type = "posts"
+  [cascade.target]
+    path = "/journal"
+    kind = "section"
 
-[related]
-  threshold = 0
-  toLower = false
-
-    [[related.indices]]
-        name = "tags"
-        weight = 100
-
-    [[related.indices]]
-        name = "categories"
-        weight = 100
-
-    [[related.indices]]
-        name = "series"
-        weight = 50
-
-    [[related.indices]]
-        name = "authors"
-        weight = 20
-
-    [[related.indices]]
-        name = "date"
-        weight = 10
-
-    [[related.indices]]
-      applyFilter = false
-      name = 'fragmentrefs'
-      type = 'fragments'
-      weight = 10
+[[cascade]]
+  type = "posts"
+  [cascade.target]
+    path = "/journal/**"
+    kind = "page"

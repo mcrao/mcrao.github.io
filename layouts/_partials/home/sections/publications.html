@@ -1,0 +1,8 @@
+<section class="mt-8" id="{{ .id }}">
+  {{ partial "components/section-heading.html" (dict "icon" .icon "title" .title "prefix" "<<" "suffix" ">>") }}
+  <div class="grid grid-cols-1 gap-4">
+    {{ range .items }}
+      {{ partial "home/cards/publication.html" . }}
+    {{ end }}
+  </div>
+</section>
