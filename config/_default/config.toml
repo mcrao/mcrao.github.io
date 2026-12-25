@@ -2,7 +2,7 @@
 # Theme: Nerdy (https://github.com/hugo-themes/nerdy)
 
 theme = "nerdy"
-baseURL = "https://mcrao.github.io/"
+baseURL = "https://www.jonam.io/"
 defaultContentLanguage = "en"
 
 enableRobotsTXT = true

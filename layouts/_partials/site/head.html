@@ -5,6 +5,27 @@
 {{ with (.Description | default site.Params.description) }}<meta name="description" content="{{ . }}">{{ end }}
 {{ with site.Params.author }}<meta name="author" content="{{ . }}">{{ end }}
 
+{{- $ogTitle := .Title -}}
+{{- $ogDescription := .Description | default site.Params.description -}}
+{{- if .IsHome -}}
+  {{- $ogTitle = site.Params.ogTitle | default site.Title -}}
+  {{- $ogDescription = site.Params.ogDescription | default $ogDescription -}}
+{{- end -}}
+{{- $ogImage := "og.png" | absURL -}}
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $ogTitle }}">
+{{ with $ogDescription }}<meta property="og:description" content="{{ . }}">{{ end }}
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $ogImage }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Manoj Chandrashekar Rao — Inference · Agents · Evals">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $ogTitle }}">
+{{ with $ogDescription }}<meta name="twitter:description" content="{{ . }}">{{ end }}
+<meta name="twitter:image" content="{{ $ogImage }}">
+
 {{ with .Params.externalUrl }}
   {{ $canonical := . }}
   {{ $redirect := . }}
